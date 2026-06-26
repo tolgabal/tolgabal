@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi there, I'm Tolga Bal! 👋
 
-<!--
-**tolgabal/tolgabal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a software engineer focused on building robust and scalable applications. I love solving complex problems, writing clean code, and continuously learning new technologies.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 About Me
+- 🔭 I’m currently working on improving my skills in software architecture and design patterns.
+- 🌱 I’m currently learning deeper aspects of cloud development and system design.
+- 💬 Ask me about backend architectures, databases, or electronic DIY projects!
+
+### 🛠️ Tech Stack & Tools
+- **Languages:** C#, JavaScript, TypeScript, SQL
+- **Frameworks & Libraries:** .NET, NestJS, Node.js, React
+- **Databases:** SQL Server, PostgreSQL
+- **Tools & Platforms:** Git, Docker, Overleaf
+
+### 📊 GitHub Stats
+---
+*Insert your GitHub Stats Card here*
+---
+
+### 📫 Connect with me
+- 💼 [LinkedIn](https://www.linkedin.com/in/tolga-bal-7725a2317/)
+- 📧 [Email](mailto:baltolga@outlook.com)
